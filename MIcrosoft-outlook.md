@@ -12,3 +12,4 @@ L'email è un messaggio di posta elettronica, un contenuto che può essere compo
 5. Pulisci: compatta i messaggi
 6. Sposta in: sposta il messaggio in un'altra cartella
 ***
+https://github.com/MasciaMazzetti/Portfolio/blob/17a038474273372387d0362f61fc8a999e7e7d6f/Colorato%203D%20Matematica%20Divertente%20Infografica.png
